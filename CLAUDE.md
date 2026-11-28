@@ -42,6 +42,7 @@ GitHub Pages serves the `main` branch as is, so every push updates the live site
 | `blueprint/index.html` | The example Blueprint. Linked from Pricing, not in the navigation |
 | `call/index.html` | Book a call |
 | `privacy/index.html` | Privacy policy. Linked from every footer and under each form |
+| `investors/index.html` | For PE and VC: the page for private equity and venture capital firms. In the footer only |
 | `contact/index.html` | Contact |
 | `404.html` | Shown for any address that does not exist |
 | `site.css` | Every style on the site |
@@ -55,15 +56,15 @@ GitHub Pages serves the `main` branch as is, so every push updates the live site
 | `backend/forms.gs`, `backend/appsscript.json` | A reference copy of the script that sends the forms. See "Sending the forms" |
 | `CNAME`, `.nojekyll` | Domain and Pages settings. Leave both alone |
 
-The twelve pages share the same `<head>` block, header and footer. They are copied into each file rather than generated, so a change to the navigation or footer means editing all twelve (and `404.html`). The two case study pages sit one folder deeper, so search with `*/index.html */*/index.html`.
+The thirteen pages share the same `<head>` block, header and footer. They are copied into each file rather than generated, so a change to the navigation or footer means editing all thirteen (and `404.html`). The two case study pages sit one folder deeper, so search with `*/index.html */*/index.html`.
 
 ## How the pages work
 
-Each page is a real address: `/`, `/how-it-works/`, `/case-studies/`, `/case-studies/ai-travel-planning-app/`, `/case-studies/ai-sales-platform/`, `/assessment/`, `/about/`, `/pricing/`, `/blueprint/`, `/call/`, `/contact/`, `/privacy/`. Links between them use those paths, and the current page carries `aria-current="page"` in the header and footer navigation.
+Each page is a real address: `/`, `/how-it-works/`, `/case-studies/`, `/case-studies/ai-travel-planning-app/`, `/case-studies/ai-sales-platform/`, `/assessment/`, `/about/`, `/pricing/`, `/blueprint/`, `/call/`, `/contact/`, `/privacy/`, `/investors/`. Links between them use those paths, and the current page carries `aria-current="page"` in the header and footer navigation.
 
 The header navigation holds How it works, Case studies, Pricing, Contact and the assessment button. About is in the footer only: the founder had it taken out of the header (25 Nov 2026), so do not add it back. Book a call sits in the footer, on Contact, on the assessment page and under the closing button on Home.
 
-The footer has three columns: the brand and its line, the page links under "Explore", and "Contact" with the email address and the line "Based in Detroit, MI". The email is styled like the page links beside it, with no underline until hover: the founder found the first version, a bold underlined address over a bare "Detroit, MI", not professional looking. The founder asked for the address and the location to be on the site (25 Nov 2026). The public address is contact@pileusops.com, which she chose over a named one. They also appear in the facts list on the Contact page. If either changes, change it in the footer of every HTML file and on Contact. The footer links end with Privacy. The assessment stays the main route in. The call is the alternative to it, never the replacement.
+The footer has three columns: the brand and its line, the page links under "Explore", and "Contact" with the email address and the line "Based in Detroit, MI". The email is styled like the page links beside it, with no underline until hover: the founder found the first version, a bold underlined address over a bare "Detroit, MI", not professional looking. The founder asked for the address and the location to be on the site (25 Nov 2026). The public address is contact@pileusops.com, which she chose over a named one. They also appear in the facts list on the Contact page. If either changes, change it in the footer of every HTML file and on Contact. The footer links end with Book a call, For PE and VC, then Privacy. For PE and VC is in the footer only: the founder asked for it there (28 Nov 2026), so do not add it to the header. The assessment stays the main route in. The call is the alternative to it, never the replacement.
 
 `app.js` runs on every page, so each interactive block is guarded by the element it needs:
 
@@ -294,6 +295,15 @@ Added 26 Nov 2026 from the founder's SEO implementation pack.
 - The footer line reads "Pileus Ops is an AI operations firm in Detroit, MI." on every page.
 - LinkedIn: the company page https://www.linkedin.com/company/pileusops/ is in the sitewide `sameAs` and beside the email on Contact. The founder's profile https://www.linkedin.com/in/jaclynvcurtis/ is in the About page's Person `sameAs` and on her name on the team card. Add any new profile (Crunchbase, Clutch, Google Business Profile) to the sitewide `sameAs` on every page.
 - Not done yet: names for the About advisors.
+
+## For PE and VC
+
+`/investors/` was added 28 Nov 2026 at the founder's request, for private equity and venture capital firms and their portfolio companies of 10 to 100 people. It sells the same thing as every other page, seen from the investor's seat: each portfolio company runs as one system it owns, and for private equity each add-on joins that system instead of starting over.
+
+- The opening story, then the two kinds of portfolio (private equity, venture capital), then the life of a deal (before close, the first 100 days, every add-on after, through the hold, at exit) and five stories of what one system makes possible, each with a "Draws on" line. Every story shows the insight and the action, like the case studies.
+- It closes on Book a call, since a fund wants a conversation, with the email and the assessment as the alternatives.
+- Prices come from Pricing by link. Do not quote portfolio discounts or fund terms unless the founder gives them.
+- The copy rules above all apply: never sound new, never count clients, staying on is optional.
 
 ## Privacy policy
 

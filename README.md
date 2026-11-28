@@ -11,6 +11,7 @@ Plain HTML, CSS and JavaScript with no build step. Each page has its own address
 | `/case-studies/` | `case-studies/index.html` |
 | `/assessment/` | `assessment/index.html` |
 | `/about/` | `about/index.html` |
+| `/investors/` | `investors/index.html` |
 
 Styles live in `site.css` and the scripts in `brand.js`, `hero.js` and `app.js`.
 
