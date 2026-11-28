@@ -298,9 +298,9 @@ Added 26 Nov 2026 from the founder's SEO implementation pack.
 
 ## For PE and VC
 
-`/investors/` was added 28 Nov 2026 at the founder's request, for private equity and venture capital firms and their portfolio companies of 10 to 100 people. It sells the same thing as every other page, seen from the investor's seat: each portfolio company runs as one system it owns, and for private equity each add-on joins that system instead of starting over.
+`/investors/` was added 28 Nov 2026 at the founder's request, for private equity, venture capital and family offices and their portfolio companies of 10 to 100 people (family offices added at the founder's request the same day). It sells the same thing as every other page, seen from the investor's seat: each portfolio company runs as one system it owns, and for private equity each add-on joins that system instead of starting over.
 
-- The opening story, then the two kinds of portfolio (private equity, venture capital), then the life of a deal (before close, the first 100 days, every add-on after, through the hold, at exit) and five stories of what one system makes possible, each with a "Draws on" line. Every story shows the insight and the action, like the case studies.
+- A short opening (the founder found the first version far too wordy, so keep it to two lines under the definition), then three one-line cards for private equity, venture capital and family offices (she did not want this spelled out at length), then the life of a deal (before close, the first 100 days, every add-on after, through the hold, at exit) and five stories of what one system makes possible, each with a "Draws on" line. Every story shows the insight and the action, like the case studies.
 - It closes on Book a call, since a fund wants a conversation, with the email and the assessment as the alternatives.
 - Prices come from Pricing by link. Do not quote portfolio discounts or fund terms unless the founder gives them.
 - The copy rules above all apply: never sound new, never count clients, staying on is optional.
