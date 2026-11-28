@@ -42,7 +42,7 @@ GitHub Pages serves the `main` branch as is, so every push updates the live site
 | `blueprint/index.html` | The example Blueprint. Linked from Pricing, not in the navigation |
 | `call/index.html` | Book a call |
 | `privacy/index.html` | Privacy policy. Linked from every footer and under each form |
-| `investors/index.html` | For PE and VC: the page for private equity and venture capital firms. In the footer only |
+| `investors/index.html` | For investors: the page for private equity, venture capital and family offices. In the footer only |
 | `contact/index.html` | Contact |
 | `404.html` | Shown for any address that does not exist |
 | `site.css` | Every style on the site |
@@ -64,7 +64,7 @@ Each page is a real address: `/`, `/how-it-works/`, `/case-studies/`, `/case-stu
 
 The header navigation holds How it works, Case studies, Pricing, Contact and the assessment button. About is in the footer only: the founder had it taken out of the header (25 Nov 2026), so do not add it back. Book a call sits in the footer, on Contact, on the assessment page and under the closing button on Home.
 
-The footer has three columns: the brand and its line, the page links under "Explore", and "Contact" with the email address and the line "Based in Detroit, MI". The email is styled like the page links beside it, with no underline until hover: the founder found the first version, a bold underlined address over a bare "Detroit, MI", not professional looking. The founder asked for the address and the location to be on the site (25 Nov 2026). The public address is contact@pileusops.com, which she chose over a named one. They also appear in the facts list on the Contact page. If either changes, change it in the footer of every HTML file and on Contact. The footer links end with Book a call, For PE and VC, then Privacy. For PE and VC is in the footer only: the founder asked for it there (28 Nov 2026), so do not add it to the header. The assessment stays the main route in. The call is the alternative to it, never the replacement.
+The footer has three columns: the brand and its line, the page links under "Explore", and "Contact" with the email address and the line "Based in Detroit, MI". The email is styled like the page links beside it, with no underline until hover: the founder found the first version, a bold underlined address over a bare "Detroit, MI", not professional looking. The founder asked for the address and the location to be on the site (25 Nov 2026). The public address is contact@pileusops.com, which she chose over a named one. They also appear in the facts list on the Contact page. If either changes, change it in the footer of every HTML file and on Contact. The footer links end with Book a call, For investors, then Privacy. For investors is in the footer only: the founder asked for it there (28 Nov 2026), so do not add it to the header. The assessment stays the main route in. The call is the alternative to it, never the replacement.
 
 `app.js` runs on every page, so each interactive block is guarded by the element it needs:
 
@@ -296,9 +296,12 @@ Added 26 Nov 2026 from the founder's SEO implementation pack.
 - LinkedIn: the company page https://www.linkedin.com/company/pileusops/ is in the sitewide `sameAs` and beside the email on Contact. The founder's profile https://www.linkedin.com/in/jaclynvcurtis/ is in the About page's Person `sameAs` and on her name on the team card. Add any new profile (Crunchbase, Clutch, Google Business Profile) to the sitewide `sameAs` on every page.
 - Not done yet: names for the About advisors.
 
-## For PE and VC
+## For investors
 
-`/investors/` was added 28 Nov 2026 at the founder's request, for private equity, venture capital and family offices and their portfolio companies of 10 to 100 people (family offices added at the founder's request the same day). It sells the same thing as every other page, seen from the investor's seat: each portfolio company runs as one system it owns, and for private equity each add-on joins that system instead of starting over.
+The footer link was "For PE and VC" until family offices were added; it was renamed "For investors" on 28 Nov 2026 to cover all three.
+
+
+`/investors/` was added 28 Nov 2026 at the founder's request, for private equity, venture capital and family offices and their portfolio companies of 10 to 100 people. It sells the same thing as every other page, seen from the investor's seat: each portfolio company runs as one system it owns, and for private equity each add-on joins that system instead of starting over.
 
 - Keep it short: the founder found the first versions far too long, on desktop and especially on a phone (28 Nov 2026). Do not grow it back.
 - A short opening, then three one-line cards for private equity, venture capital and family offices (she did not want this spelled out at length), then three steps that fit all three kinds of investor (before you invest, the first 100 days, through the hold), then one section of four stories, two labelled "Company" and two "Fund", each with a "Draws on" line. The fund side is the founder's "help me help you to the benefit of us": spotting issues, gaps and opportunities across companies early. Every story shows the insight and the action. The note under the stories says each company chooses what the fund sees; keep it, since it answers the CEO's first worry.
