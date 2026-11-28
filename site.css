@@ -958,3 +958,21 @@ a.cstitle:hover{text-decoration:underline;text-underline-offset:6px;text-decorat
 
 .ptc .role a{color:inherit;text-underline-offset:3px}
 .cxfacts span a{color:var(--sales);font-weight:600}
+
+/* For investors: the three-step picture, first look to long hold */
+.journey{margin-top:clamp(28px,4vw,52px);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));background:#fff;border:1px solid var(--line);border-radius:28px;box-shadow:0 40px 80px rgba(11,18,32,.1),0 8px 20px rgba(11,18,32,.05)}
+.jstep{position:relative;padding:clamp(22px,2.6vw,34px)}
+.jstep+.jstep{border-left:1px solid var(--line)}
+.jstep+.jstep::before{content:"\2192";position:absolute;left:-15px;top:clamp(70px,7vw,96px);width:28px;height:28px;border-radius:50%;background:#fff;border:1px solid var(--line);display:grid;place-items:center;font-size:15px;color:var(--sales)}
+.jstep svg{display:block;width:100%;max-width:300px;height:auto;margin:0 auto 22px}
+.jstep svg text{font-family:var(--mono);font-size:8.5px;letter-spacing:.06em;fill:var(--mute)}
+.jstep svg text.k{font-size:9.5px;fill:var(--sales)}
+.jstep small{display:block;font-family:var(--mono);font-weight:500;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--sales);margin-bottom:8px}
+.jstep h3{margin:0 0 6px;font-family:var(--disp);font-weight:600;font-size:22px;letter-spacing:-.02em;line-height:1.2}
+.jstep p{margin:0;font-size:16.5px;color:var(--mute)}
+@media (max-width:860px){
+  .journey{grid-template-columns:1fr}
+  .jstep+.jstep{border-left:0;border-top:1px solid var(--line)}
+  .jstep+.jstep::before{content:"\2193";left:50%;top:-15px;transform:translateX(-50%)}
+  .jstep svg{max-width:260px}
+}
