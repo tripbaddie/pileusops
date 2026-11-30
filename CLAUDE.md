@@ -312,7 +312,7 @@ The footer link was "For PE and VC" until family offices were added; it was rena
 
 ## For IT firms
 
-`/partners/` was added 30 Nov 2026 at the founder's request: a partner page for IT firms and managed service providers, so AI operations can be delivered through them. Built the same way as For investors and kept as short.
+`/partners/` was added 30 Nov 2026 at the founder's request: a partner page for IT firms and managed service providers, so AI operations can be delivered through them. Built the same way as For investors and kept as short. The footer link reads "For IT partners" (founder, 30 Nov 2026).
 
 - The idea: their clients ask for AI and most IT firms cannot staff it. We build each client one system it owns, and the client stays theirs. We never do hardware, so we are a partner to the client's IT provider, not a rival.
 - Three ways to partner, one line each: Refer, Co-deliver, Sold by you. No commission, revenue share or partner discount is stated anywhere. Do not add terms unless the founder gives them.
