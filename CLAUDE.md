@@ -43,7 +43,7 @@ GitHub Pages serves the `main` branch as is, so every push updates the live site
 | `call/index.html` | Book a call |
 | `privacy/index.html` | Privacy policy. Linked from every footer and under each form |
 | `investors/index.html` | For investors: the page for private equity, venture capital and family offices. In the footer only |
-| `partners/index.html` | For IT firms: the partner page for IT firms and managed service providers. In the footer only |
+| `partners/index.html` | For IT partners: the partner page for IT firms and managed service providers. In the footer only |
 | `contact/index.html` | Contact |
 | `404.html` | Shown for any address that does not exist |
 | `site.css` | Every style on the site |
@@ -65,7 +65,7 @@ Each page is a real address: `/`, `/how-it-works/`, `/case-studies/`, `/case-stu
 
 The header navigation holds How it works, Case studies, Pricing, Contact and the assessment button. About is in the footer only: the founder had it taken out of the header (25 Nov 2026), so do not add it back. Book a call sits in the footer, on Contact, on the assessment page and under the closing button on Home.
 
-The footer has three columns: the brand and its line, the page links under "Explore", and "Contact" with the email address and the line "Based in Detroit, MI". The email is styled like the page links beside it, with no underline until hover: the founder found the first version, a bold underlined address over a bare "Detroit, MI", not professional looking. The founder asked for the address and the location to be on the site (25 Nov 2026). The public address is contact@pileusops.com, which she chose over a named one. They also appear in the facts list on the Contact page. If either changes, change it in the footer of every HTML file and on Contact. The footer links end with Book a call, For investors, For IT firms, then Privacy. For IT firms is in the footer only too, at the founder's request (30 Nov 2026). For investors is in the footer only: the founder asked for it there (28 Nov 2026), so do not add it to the header. The assessment stays the main route in. The call is the alternative to it, never the replacement.
+The footer has three columns: the brand and its line, the page links under "Explore", and "Contact" with the email address and the line "Based in Detroit, MI". The email is styled like the page links beside it, with no underline until hover: the founder found the first version, a bold underlined address over a bare "Detroit, MI", not professional looking. The founder asked for the address and the location to be on the site (25 Nov 2026). The public address is contact@pileusops.com, which she chose over a named one. They also appear in the facts list on the Contact page. If either changes, change it in the footer of every HTML file and on Contact. The footer links end with Book a call, For investors, For IT partners, then Privacy. For IT partners is in the footer only too, at the founder's request (30 Nov 2026). For investors is in the footer only: the founder asked for it there (28 Nov 2026), so do not add it to the header. The assessment stays the main route in. The call is the alternative to it, never the replacement.
 
 `app.js` runs on every page, so each interactive block is guarded by the element it needs:
 
@@ -310,7 +310,7 @@ The footer link was "For PE and VC" until family offices were added; it was rena
 - Prices come from Pricing by link. Do not quote portfolio discounts or fund terms unless the founder gives them.
 - The copy rules above all apply: never sound new, never count clients, staying on is optional.
 
-## For IT firms
+## For IT partners
 
 `/partners/` was added 30 Nov 2026 at the founder's request: a partner page for IT firms and managed service providers, so AI operations can be delivered through them. Built the same way as For investors and kept as short. The footer link reads "For IT partners" (founder, 30 Nov 2026).
 
@@ -330,5 +330,5 @@ The footer link was "For PE and VC" until family offices were added; it was rena
 - 118 apps in the average company: BetterCloud, State of SaaS 2026.
 - 46% of paid licenses unused (Home and Pricing): Zylo, 2026 SaaS Management Index, checked against zylo.com on 24 Nov 2026. Home said 36% before that check.
 - 45 handoffs between 10 apps is arithmetic: every app paired with every other.
-- Nearly half of IT providers say AI is what clients ask for most (For IT firms): Kaseya, 2026 State of the MSP Report, 1,061 MSPs: 48% name AI the top client need, 13% earn meaningful revenue from it.
+- Nearly half of IT providers say AI is what clients ask for most (For IT partners): Kaseya, 2026 State of the MSP Report, 1,061 MSPs: 48% name AI the top client need, 13% earn meaningful revenue from it.
 - $9,455 median software spend per employee a year (Pricing): Zylo, 2026 SaaS Management Index, checked against zylo.com on 24 Nov 2026.
