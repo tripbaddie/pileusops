@@ -53,6 +53,7 @@ GitHub Pages serves the `main` branch as is, so every push updates the live site
 | `og.png` | The image shown when a link to the site is shared |
 | `logo.png` | Square 512px mushroom mark. The logo search engines use, named in the JSON-LD |
 | `favicon.svg` | The browser tab icon |
+| `email/signature.png` | The logo lockup in Jaclyn's email signature, 884 by 100 (2x). Gmail loads it from https://pileusops.com/email/signature.png, so keep the address |
 | `sitemap.xml`, `robots.txt` | For search engines. Add any new page to the sitemap |
 | `backend/forms.gs`, `backend/appsscript.json` | A reference copy of the script that sends the forms. See "Sending the forms" |
 | `CNAME`, `.nojekyll` | Domain and Pages settings. Leave both alone |
