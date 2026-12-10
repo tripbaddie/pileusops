@@ -291,7 +291,7 @@ The options are written for B2B software and services companies. Keep them that 
 Added 26 Nov 2026 from the founder's SEO implementation pack.
 
 - Every page has a title and meta description written for search, and `og:title` and `og:description` must match them exactly.
-- Each page has a plain `<p class="def">` statement under its heading (on Home, under the hero button). It says what the page is in words a search engine or an AI assistant can lift. Keep its facts in step with the page: prices, counts, the 10 to 100 person range.
+- Each page has a plain `<p class="def">` statement under its heading, except Home: the founder had the one under the hero button removed (10 Dec 2026), so do not add it back. It says what the page is in words a search engine or an AI assistant can lift. Keep its facts in step with the page: prices, counts, the 10 to 100 person range.
 - Each page carries two JSON-LD blocks before `</head>`: the sitewide block (the company, Detroit, the founder) and one for that page. The sitewide block is identical on every page, so change it in all nine.
 - The FAQ markup on How it works and Pricing must match the visible questions and answers word for word. If you change an answer on the page, change it in the JSON-LD too. Home has no FAQ markup because its questions repeat How it works.
 - FAQ questions are `<h3>` inside each `<summary>`, so they read as headings and the accordion still works.
